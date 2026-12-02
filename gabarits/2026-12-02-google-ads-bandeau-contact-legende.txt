@@ -1,0 +1,18 @@
+Vous faites de la publicité Google ? Un bouton « Appeler » peut désormais apparaître sur votre site… sans que vous l'ayez demandé.
+
+Google vient de documenter une nouvelle option pour les annonces du Réseau de Recherche, appelée « featured actions » (actions mises en avant).
+
+📱 Le principe : quand une personne clique sur votre annonce depuis l'application Google, votre site s'ouvre avec un bandeau en haut de page, par exemple « Appeler » ou « WhatsApp ».
+⚙️ Elle s'active par défaut si votre campagne compte les appels, les messages ou les formulaires comme objectif (conversion).
+🧘 C'est utile si vous pouvez répondre vite. Mais si vous êtes en séance toute la journée, un appel manqué peut décevoir : mieux vaut parfois orienter vers la prise de rendez-vous en ligne.
+🔧 Pour la couper : menu Administration › Paramètres du compte, rubrique dédiée aux actions mises en avant, puis « Désactivé ».
+
+Bon à savoir : cliquer sur le bandeau ne coûte rien de plus, seul le clic sur l'annonce est facturé. Google ne précise pas encore la date d'arrivée en France : surveillez vos paramètres.
+
+Vous voulez qu'on regarde votre compte Google Ads ensemble ? Écrivez-moi ADS en message privé.
+
+Source : Search Engine Roundtable, aide officielle Google Ads
+
+— RV Consulting · Formations digitales certifiées Qualiopi · Lyon
+
+#googleads #publicitegoogle #marketinglocal #visibiliteenligne #priserendezvous #naturopathe #sophrologue #hypnotherapeute #praticienbienetre #masseurbienetre #artisanlyon #entrepreneurlyon #lyon #auvergnerhonealpes
